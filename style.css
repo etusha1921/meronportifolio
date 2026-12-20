@@ -1,0 +1,170 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #151e35;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #63e6c5;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #63e6c5;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(
+        135deg, #101a32, #243b65
+    );
+}
+
+.hero h3 {
+    color: #63e6c5;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #7c9cff;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 550px;
+    color: #c4cce0;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #63e6c5;
+    color: #101a32;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #63e6c5;
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+section p {
+    max-width: 750px;
+    margin: auto;
+    color: #c4cce0;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills div {
+    background: #192640;
+    padding: 18px 25px;
+    border-radius: 10px;
+    border: 1px solid #35496c;
+}
+
+.project {
+    background: #192640;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 650px;
+    border-radius: 12px;
+}
+
+.project h3 {
+    color: #7c9cff;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #63e6c5;
+    color: #101a32;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+button:hover, .btn:hover {
+    background: #7c9cff;
+}
+
+footer {
+    background: #151e35;
+    text-align: center;
+    padding: 25px;
+    color: #c4cce0;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+}
